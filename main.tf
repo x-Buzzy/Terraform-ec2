@@ -97,7 +97,3 @@ resource "aws_iam_role_policy" "read_token" {
   })
 }
 
-output "public_ip" {
-  value = aws_instance.app.public_ip
-}
-
